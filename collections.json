@@ -68,5 +68,20 @@
   "slug": "top-5-chien",
   "title": "Les 5 produits pour chien les plus achetés",
   "date": "2026-12-06"
+ },
+ {
+  "slug": "proprete-chiot",
+  "title": "Propreté du chiot : les 5 best-sellers",
+  "date": "2026-12-07"
+ },
+ {
+  "slug": "friandises-chat",
+  "title": "Friandises pour chat : les 4 best-sellers",
+  "date": "2026-12-07"
+ },
+ {
+  "slug": "noel-jeux-de-societe",
+  "title": "Noël : 5 jeux de société best-sellers",
+  "date": "2026-12-07"
  }
 ]
